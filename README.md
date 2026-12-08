@@ -25,7 +25,7 @@ The folders `67js`, `assets`, `records`, `renders` and `dist` are not in this re
 <br>
 
 <p align="center">
-  <sub>Made by CodePawl, an independent 3D studio in Vietnam.</sub>
+  <sub>Made by CodePawl, a 3D research company in Vietnam.</sub>
   <br>
   <sub>
     <a href="https://codepawl.com">Website</a> |
@@ -33,6 +33,7 @@ The folders `67js`, `assets`, `records`, `renders` and `dist` are not in this re
     <a href="https://github.com/codepawl">GitHub</a> |
     <a href="https://huggingface.co/codepawl">Hugging Face</a> |
     <a href="https://www.youtube.com/@codepawlhq">YouTube</a> |
-    <a href="https://www.threads.com/@codepawl">Threads</a>
+    <a href="https://www.threads.com/@codepawl">Threads</a> |
+      <a href="https://www.linkedin.com/company/codepawl/">LinkedIn</a>
   </sub>
 </p>
